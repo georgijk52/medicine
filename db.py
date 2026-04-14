@@ -25,7 +25,7 @@ class Database:
             cur.execute("select * from medicines")
             return cur.fetchall()
 
-    def
+
 
 
 dao = Database()
